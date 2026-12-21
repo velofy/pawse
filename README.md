@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://velofy.co/pawse/"><picture>
+  <a href="https://github.com/velofy/pawse/tree/main/docs"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/velofy/pawse/main/assets/tile-dark.svg">
     <img alt="Pawse" src="https://raw.githubusercontent.com/velofy/pawse/main/assets/tile-light.svg" width="360">
   </picture></a>
@@ -9,7 +9,7 @@
 
 **The pomeranian that makes you take breaks.**
 
-Docs: **https://velofy.co/pawse/**
+Docs: **https://github.com/velofy/pawse/tree/main/docs**
 
 [![Release](https://img.shields.io/github/v/release/velofy/pawse)](https://github.com/velofy/pawse/releases/latest)
 [![License: MIT](https://img.shields.io/github/license/velofy/pawse)](LICENSE)
@@ -86,16 +86,16 @@ open the Control Panel, or quit.
 
 ## Documentation
 
-Full docs live at **https://velofy.co/pawse/**:
+Full docs live at **https://github.com/velofy/pawse/tree/main/docs**:
 
-- [Installation](https://velofy.co/pawse/installation/)
-- [First run](https://velofy.co/pawse/first-run/)
-- [Using Pawse](https://velofy.co/pawse/using-pawse/)
-- [Configuration](https://velofy.co/pawse/configuration/)
-- [Custom dog](https://velofy.co/pawse/custom-dog/)
-- [Privacy](https://velofy.co/pawse/privacy/)
-- [Troubleshooting](https://velofy.co/pawse/troubleshooting/)
-- [Changelog](https://velofy.co/pawse/changelog/)
+- [Installation](docs/installation.md)
+- [First run](docs/first-run.md)
+- [Using Pawse](docs/using-pawse.md)
+- [Configuration](docs/configuration.md)
+- [Custom dog](docs/custom-dog.md)
+- [Privacy](docs/privacy.md)
+- [Troubleshooting](docs/troubleshooting.md)
+- [Changelog](docs/changelog.md)
 
 ## Customize
 
