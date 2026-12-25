@@ -161,3 +161,5 @@ Issues and pull requests are welcome. Run `cargo test --manifest-path src-tauri/
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+Made by [Velofy](https://velofy.co/). Co-founder: [Anish Kr Singh](https://anishfyi.com/).
